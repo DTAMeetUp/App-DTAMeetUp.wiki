@@ -67,4 +67,4 @@ Use tabs in Android Studio (with setting of 4 spaces per tab).
 
 Do not have trailing whitespace in your lines.
 
-Lines should be 80 characters or less, as a soft limit. (?)
+Lines should be 80 characters or less, as a soft limit. (TO DISCUSS)
