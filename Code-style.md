@@ -4,7 +4,7 @@ Use `UpperCamelCase` for classes, interfaces, enums, etc. and `lowerCamelCase` f
 variables and methods names.
 
 Class attributes aren't decorated in any way. Don't prefix or suffix with
-underscores or m, etc. (?)
+underscores or m, etc. (TO DISCUSS)
 
 ### Files ###
 All activities' names end with `Activity[.java]`.
@@ -22,6 +22,23 @@ For constructors, methods, use the most restrictive protection when possible.
 You can put private and change it later on if needed.
 For methods called by buttons, the signature is always ```protected void [name](View view)``` 
 
+### Brackets ###
+
+Always a space between closing bracket and opening brace.
+No space between class name and bracket, neither between method name and bracket :
+```java
+public MyObject() {
+    public MyObject() {
+```
+A space between keyword (like if) and bracket.
+```java
+if (someCondition) {
+    doSomething();
+} else {
+    while (someOtherCondition) {
+        doSomethingElse();
+    }
+}
 ### Braces ###
 
 Use K&R-style braces. Braces go on the same line everywhere :
