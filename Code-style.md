@@ -38,7 +38,7 @@ if (someCondition) {
     while (someOtherCondition) {
         doSomethingElse();
     }
-}
+}```
 ### Braces ###
 
 Use K&R-style braces. Braces go on the same line everywhere :
