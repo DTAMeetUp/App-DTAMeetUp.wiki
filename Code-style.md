@@ -7,7 +7,7 @@ Class attributes aren't decorated in any way. Don't prefix or suffix with
 underscores or m, etc. (?)
 
 ### Files ###
-All activities end with `Activity[.java]`.
+All activities' names end with `Activity[.java]`.
 For a given `FooBarActivity.java`, the associated xml file is named `activity_foo_bar.xml`.
 
 ## Miscelleanous ##
@@ -16,12 +16,12 @@ For a given `FooBarActivity.java`, the associated xml file is named `activity_fo
 Use ```private``` for any attribute.
 For constructors, methods, use the most restrictive protection when possible.
 You can put private and change it later on if needed.
-For methods called by buttons, the signature is always ```protected void clicked(View view)``` 
+For methods called by buttons, the signature is always ```protected void [name](View view)``` 
 
 ### Braces ###
 
 Use K&R-style braces. Braces go on the same line everywhere :
-```c++
+```java
 public MyObject() {
     public MyObject() {
         if (someCondition) {
