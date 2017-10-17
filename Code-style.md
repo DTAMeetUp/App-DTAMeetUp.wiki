@@ -10,6 +10,8 @@ underscores or m, etc. (TO DISCUSS)
 All activities' names end with `Activity[.java]`.
 For a given `FooBarActivity.java`, the associated xml file is named `activity_foo_bar.xml`.
 
+
+
 ## Miscelleanous ##
 ### Language ###
 
